@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+Pillow
+requests
+groq
+opencv-python
+numpy
+pytesseract
+python-dotenv
